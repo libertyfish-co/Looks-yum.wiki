@@ -14,3 +14,11 @@
 ```sh
 ssh ユーザ名@133.18.55.46
 ```
+
+### 環境構築の手順
+
+暗黙的に Fork してきた自分用の Looks-yum リポジトリを、開発向けの位置に `git clone` してきて
+
+```sh
+bundle install --path vendor/bundle
+``` 
