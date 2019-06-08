@@ -13,4 +13,4 @@ ssh [ユーザ名]@[対象サーバー]
 1. `cd Looks-yum`
 1. `bundle install --path vendor/bundle`
 1. `bundle exec rails s  -b 0.0.0.0 -p [割り当てられたポート番号]`
-   - 例: `bundle exec rails s -b 0.0.0.0 -p 3001`
+   - 例: `bundle exec rails s -b 0.0.0.0 -p 3101`
