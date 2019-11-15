@@ -12,6 +12,9 @@ ssh [ユーザ名]@[対象サーバー]
    - 例: `git clone https://github.com/someone-user/Looks-yum.git`
 1. `cd Looks-yum`
 1. `bundle install --path vendor/bundle`
+1. `bundle exec rails db:create`
+1. `bundle exec rails db:migrate`
+1. `bundle exec rails db:seed`
 1. `bundle exec rails s  -b 0.0.0.0 -p [割り当てられたポート番号]`
    - 例: `bundle exec rails s -b 0.0.0.0 -p 3101`
 
